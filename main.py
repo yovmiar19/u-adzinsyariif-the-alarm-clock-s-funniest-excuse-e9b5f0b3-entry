@@ -4,13 +4,13 @@
 Writes the funniest one-line excuse an alarm clock gives its owner
 for failing to wake them up, to /output/entry.txt.
 
-The excuse: the clock did ring, but the owner kept hitting snooze,
-so the clock took it personally and quit on the spot.
+The excuse: the owner hit the clock nine times yesterday,
+so the clock has taken out a restraining order against them.
 """
 
 import os
 
-LINE = "I rang, you snoozed me, I took it personally and quit."
+LINE = "You hit me nine times yesterday. I have a restraining order now."
 
 
 def main():
