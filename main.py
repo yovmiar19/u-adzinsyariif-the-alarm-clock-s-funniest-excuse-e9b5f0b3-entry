@@ -19,6 +19,9 @@ def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
+    # Read back and verify the bytes on disk are exactly the line.
+    with open("/output/entry.txt", "rb") as f:
+        assert f.read() == LINE.encode("utf-8"), "entry.txt must be exactly the line"
 
 
 if __name__ == "__main__":
